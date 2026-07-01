@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0547/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0547/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 說妙法決定業障經
+  identifiers:
+    krp: KR6i0547
+    cbeta: T17n0841
+    cbeta_old_id: T17n0841
+    authorityid: CA0002221
+    json_key: T0841
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0841.xml
+    old_id: T17n0841
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0547_000-T.yaml, hash: 'sha256:20b534e8a8b61b69ce3fe782475aff6d3fa9dfaed5ff9e7bfd3b15d4d436c0e3'}
+  - {seq: 1, filename: KR6i0547_001-T.yaml, hash: 'sha256:6efea110f345d27b69ebdbf29e2b0992fc7774be754eb21df7108071eacaa605'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0547_000-T.markers.yaml, hash: 'sha256:eae84c669d5de7342bdfbea294695fd72c1e0e709fcf1aaecdbc0f148c8cae46'}
+  - {seq: 1, role: markers, filename: assets/KR6i0547_001-T.markers.yaml, hash: 'sha256:141276ec45206c71780bc1dbfb10e5afcccab123dd416570ba1c514b03f750e3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0547_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1326
+  label: 說妙法決定業障經
+  type: juan
+  level: 1
+hash: sha256:413303de92e9c92e12781fa5be92a17c126ad505892a31703f0f6c8150aa8813

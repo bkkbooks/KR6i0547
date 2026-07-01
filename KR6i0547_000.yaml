@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0547/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 說妙法決定業障經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0841.xml
+    old_id: T17n0841
+hash: sha256:20b534e8a8b61b69ce3fe782475aff6d3fa9dfaed5ff9e7bfd3b15d4d436c0e3

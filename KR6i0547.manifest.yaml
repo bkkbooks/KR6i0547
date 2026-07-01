@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6i0547/v1
+canonical_location: https://kanripo.org/bkk/KR6i0547/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 說妙法決定業障經
+  identifiers:
+    alt_id:
+    - T17n0841
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0841.xml
+    old_id: T17n0841
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit4
+- short: 宮
+  label: 宮
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0547_000.yaml, hash: 'sha256:20b534e8a8b61b69ce3fe782475aff6d3fa9dfaed5ff9e7bfd3b15d4d436c0e3'}
+  - {seq: 1, filename: KR6i0547_001.yaml, hash: 'sha256:4dde3f9737d0f50be7f488226d4e410266562433f481f9e922afaa4c1527eedb'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0547_001.markers.yaml, hash: 'sha256:89b7c418f93215ccaf7715060198118e86036b4ce7a157f0bf84898aa59458b6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0547_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1326
+  label: 說妙法決定業障經
+  type: juan
+  level: 1
+hash: sha256:cd35c62cc2d6fce7992f70138ebf35662c51fa17388eabac2fbafea2fa41b0ad
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
