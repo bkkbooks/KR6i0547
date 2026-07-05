@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0547_000.yaml, hash: 'sha256:20b534e8a8b61b69ce3fe782475aff6d3fa9dfaed5ff9e7bfd3b15d4d436c0e3'}
-  - {seq: 1, filename: KR6i0547_001.yaml, hash: 'sha256:4dde3f9737d0f50be7f488226d4e410266562433f481f9e922afaa4c1527eedb'}
+  - {seq: 1, filename: KR6i0547_001.yaml, hash: 'sha256:6efea110f345d27b69ebdbf29e2b0992fc7774be754eb21df7108071eacaa605'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0547_001.markers.yaml, hash: 'sha256:89b7c418f93215ccaf7715060198118e86036b4ce7a157f0bf84898aa59458b6'}
+  - {seq: 0, role: markers, filename: assets/KR6i0547_000.markers.yaml, hash: 'sha256:dc61ebbbb882dec7e0e0e69a51211f8090ae02eec95e1f3760c94df90543203e'}
+  - {seq: 1, role: markers, filename: assets/KR6i0547_001.markers.yaml, hash: 'sha256:a49182a96a13757909717e80a4ca37d34ae11abf12c297c9576dccbc466efd9f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 說妙法決定業障經
   type: juan
   level: 1
-hash: sha256:cd35c62cc2d6fce7992f70138ebf35662c51fa17388eabac2fbafea2fa41b0ad
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:9db86340e05a06fea8f047886d4a9472538b9d2de446e5bae744f2cd0ddbab1a
